@@ -50,12 +50,13 @@ Native bring-up of **unmodified iOS 16.7.16 (`20H392`, iPhone X `iPhone10,3`, XN
 
 1. **Adreno 506 GPU acceleration** — currently software-rendered (~2 FPS).
 2. **Wi-Fi (`WCNSS/Pronto`), Bluetooth & SSH** — see `unixnu-vince` (same MSM8953 SoC) SMD/WLAN patches for reference.
-3. **Battery telemetry & charging** — `SweetBattery` is currently a stub (no real PMI8950 fuel gauge / charging status or control).
-4. **Backlight brightness control** — currently PMI8950 WLED on/off toggle only (no brightness level adjustment).
-5. **Audio (speakers, microphones) & vibration / haptics** — not implemented.
-6. **Cameras & sensors** (accelerometer, gyro, proximity, ambient light, fingerprint, etc.) — not implemented.
-7. **`App` Cryptex (`/System/Cryptexes/App`)** — mount for Safari + seed remaining stock apps into `/private/var`.
-8. **HFS+ clean sync / journaling** — persist `lsd` database across reboots for ~2 min warm boots.
+3. **Cellular / SIM / baseband** — not implemented (no modem / QMI / telephony support).
+4. **Battery telemetry & charging** — `SweetBattery` is currently a stub (no real PMI8950 fuel gauge / charging status or control).
+5. **Backlight brightness control** — currently PMI8950 WLED on/off toggle only (no brightness level adjustment).
+6. **Audio (speakers, microphones) & vibration / haptics** — not implemented.
+7. **Cameras & sensors** (accelerometer, gyro, proximity, ambient light, fingerprint, etc.) — not implemented.
+8. **`App` Cryptex (`/System/Cryptexes/App`)** — mount for Safari + seed remaining stock apps into `/private/var`.
+9. **HFS+ clean sync / journaling** — persist `lsd` database across reboots for ~2 min warm boots.
 
 ---
 
@@ -63,7 +64,7 @@ Native bring-up of **unmodified iOS 16.7.16 (`20H392`, iPhone X `iPhone10,3`, XN
 
 This port builds on top of several open-source projects and reference ports:
 
-- **[UniXNU](https://github.com/zus12873/UniXNU)** — build system, `DarwinBoot`, `ArmCpu`, `RamBlock`, `XnuPrelink`, and the `darwinboot-memory-excluded` patch (backported here from XNU 12377 to XNU 8796).
+- **[UniXNU](https://github.com/UniXNU/UniXNU)** — build system, `DarwinBoot`, `ArmCpu`, `RamBlock`, `XnuPrelink`, and the `darwinboot-memory-excluded` patch (backported here from XNU 12377 to XNU 8796).
 - **Mu-Silicium UEFI / `uefi-whyred` (N1709)** — UEFI base adapted for `xiaomi-daisy` (`MemoryMapLib`, `SimpleFbDxe`, `DaisyBootMemoryDxe`).
 - **`unixnu-vince`** — MSM8953 reference port from which the base SDCC1 eMMC driver (`vince_mmc.c`), `SweetFramebuffer` / `SweetSurface` / `SweetBattery` / `SweetWatchdog` / `SweetHID` architecture, and A53 PLL bring-up approach were adapted.
 - **Apple Open Source** — XNU `8796.141.3`, `hfs-627.100.6`, and `IOHIDFamily-1915.140.3`.
