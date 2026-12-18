@@ -1,0 +1,10 @@
+*.img
+*.ipsw
+*.trustcaches
+*.tar.gz
+*.vhdx
+*.bin
+*.fd
+*.o
+kernelcache*
+daisy_var_image.h
