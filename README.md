@@ -1,6 +1,6 @@
 # UniXNU iOS 16.7.16 on Xiaomi Mi A2 Lite (`xiaomi-daisy`)
 
-Native bring-up of **unmodified iOS 16.7.16 (`20H392`, iPhone X `iPhone10,3`, XNU `8796.141.3`)** on a **Xiaomi Mi A2 Lite (`xiaomi-daisy`, Qualcomm Snapdragon 625 / MSM8953, 8× Cortex-A53, 3/32 GB)** using [UniXNU](https://github.com/zus12873/UniXNU) and Mu-Silicium UEFI.
+Native bring-up of **unmodified iOS 16.7.16 (`20H392`, iPhone X `iPhone10,3`, XNU `8796.141.3`)** on a **Xiaomi Mi A2 Lite (`xiaomi-daisy`, Qualcomm Snapdragon 625 / MSM8953, 8× Cortex-A53, 3/32 GB)** using [UniXNU](https://github.com/UniXNU/UniXNU) and Mu-Silicium UEFI.
 
 > **Status:** Archived / Hand-off release for the community.  
 > No proprietary Apple binaries, IPSW files, kernelcaches, or trust caches are included in this repository — only our open-source drivers, board configs, DTS, UEFI overrides, XNU patches, and build scripts.
