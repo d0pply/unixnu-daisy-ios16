@@ -1,0 +1,191 @@
+/dts-v1/;
+
+/ {
+	model = "Xiaomi Mi A2 Lite";
+	compatible = "xiaomi,daisy", "qcom,msm8953";
+	#address-cells = <2>;
+	#size-cells = <2>;
+
+	/* 3 GiB LPDDR3 contiguous: 0x40000000..0xFFFFFFFF */
+	memory@40000000 {
+		device_type = "memory";
+		reg = <0x0 0x40000000 0x0 0xC0000000>;
+	};
+
+	chosen {
+		bootargs = "-v serial=3 debug=0x14e";
+
+		framebuffer@90001000 {
+			compatible = "simple-framebuffer";
+			reg = <0x0 0x90001000 0x0 0x00c86400>;
+			width = <1080>;
+			height = <2280>;
+			stride = <3240>;
+			format = "r8g8b8";
+		};
+	};
+
+	reserved-memory {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		qseecom@84a00000 {
+			reg = <0x0 0x84a00000 0x0 0x01900000>;
+			no-map;
+		};
+
+		smem@86300000 {
+			reg = <0x0 0x86300000 0x0 0x00100000>;
+			no-map;
+		};
+
+		reserved@86400000 {
+			reg = <0x0 0x86400000 0x0 0x00400000>;
+			no-map;
+		};
+
+		mpss@86c00000 {
+			reg = <0x0 0x86c00000 0x0 0x06a00000>;
+			no-map;
+		};
+
+		adsp@8d600000 {
+			reg = <0x0 0x8d600000 0x0 0x01200000>;
+			no-map;
+		};
+
+		wcnss@8e800000 {
+			reg = <0x0 0x8e800000 0x0 0x00700000>;
+			no-map;
+		};
+
+		dfps-data@90000000 {
+			reg = <0x0 0x90000000 0x0 0x00001000>;
+			no-map;
+		};
+
+		cont-splash@90001000 {
+			label = "cont_splash_region";
+			reg = <0x0 0x90001000 0x0 0x013ff000>;
+			no-map;
+		};
+
+		venus@91400000 {
+			reg = <0x0 0x91400000 0x0 0x00700000>;
+			no-map;
+		};
+
+		mba@92000000 {
+			reg = <0x0 0x92000000 0x0 0x00100000>;
+			no-map;
+		};
+
+		gps@93000000 {
+			reg = <0x0 0x93000000 0x0 0x00200000>;
+			no-map;
+		};
+
+		zap@95000000 {
+			reg = <0x0 0x95000000 0x0 0x00002000>;
+			no-map;
+		};
+
+		ramoops@bfe80000 {
+			reg = <0x0 0xbfe80000 0x0 0x00080000>;
+			no-map;
+		};
+
+		ramoops@9ff00000 {
+			reg = <0x0 0x9ff00000 0x0 0x00100000>;
+			no-map;
+		};
+
+		rmtfs@f2d00000 {
+			reg = <0x0 0xf2d00000 0x0 0x00180000>;
+			no-map;
+		};
+	};
+
+	cpus {
+		#address-cells = <2>;
+		#size-cells = <0>;
+		timebase-frequency = <19200000>;
+
+		cpu@0 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x000>; enable-method = "psci"; };
+		cpu@1 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x001>; enable-method = "psci"; };
+		cpu@2 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x002>; enable-method = "psci"; };
+		cpu@3 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x003>; enable-method = "psci"; };
+		cpu@100 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x100>; enable-method = "psci"; };
+		cpu@101 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x101>; enable-method = "psci"; };
+		cpu@102 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x102>; enable-method = "psci"; };
+		cpu@103 { device_type = "cpu"; compatible = "arm,cortex-a53", "ARM,v8"; reg = <0x0 0x103>; enable-method = "psci"; };
+	};
+
+	psci {
+		compatible = "arm,psci-1.0", "arm,psci-0.2";
+		method = "smc";
+	};
+
+	timer {
+		compatible = "arm,armv8-timer";
+		interrupt-parent = <&intc>;
+		interrupts = <1 2 0xff08>,
+		             <1 3 0xff08>,
+		             <1 4 0xff08>,
+		             <1 1 0xff08>;
+		clock-frequency = <19200000>;
+	};
+
+	soc@0 {
+		compatible = "simple-bus";
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		disp0@b004000 {
+			unixnu,adt-name = "disp0";
+			compatible = "sweet,display";
+			device_type = "display-subsystem";
+			reg = <0x0 0x0b004000 0x0 0x1000>;
+			canvas-width = <1125>;
+			canvas-height = <2436>;
+		};
+
+		intc: interrupt-controller@b000000 {
+			unixnu,adt-name = "intc";
+			compatible = "arm,gic-400", "qcom,msm-qgic2";
+			interrupt-controller;
+			#interrupt-cells = <3>;
+			#address-cells = <0>;
+			#size-cells = <0>;
+			reg = <0x0 0x0b000000 0x0 0x1000>,
+			      <0x0 0x0b002000 0x0 0x1000>;
+		};
+
+		serial@78af000 {
+			compatible = "qcom,msm-uartdm-v1.4", "qcom,msm-uartdm";
+			reg = <0x0 0x078af000 0x0 0x200>;
+		};
+
+		mmc@7824900 {
+			compatible = "qcom,msm8953-sdhci", "qcom,sdhci-msm-v4";
+			reg = <0x0 0x07824900 0x0 0x500>, <0x0 0x07824000 0x0 0x800>;
+			bus-width = <8>;
+		};
+
+		i2c@78b7000 {
+			compatible = "qcom,i2c-qup-v2.2.1";
+			reg = <0x0 0x078b7000 0x0 0x600>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			touchscreen@5d {
+				compatible = "goodix,gt917d";
+				reg = <0x5d>;
+				touchscreen-size-x = <1080>;
+				touchscreen-size-y = <2280>;
+			};
+		};
+	};
+};

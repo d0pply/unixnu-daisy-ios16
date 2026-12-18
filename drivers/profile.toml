@@ -1,0 +1,101 @@
+["os"]
+"name" = "ios-16.7.16-20H392"
+"darwin" = "22.6.0"
+"xnu_version" = "8796.141.3"
+"xnu_revision" = "1b191cb58250d0705d8a51287127505aa4bc0789"
+"driverkit_tag" = "xnu-8796.101.5"
+"trustcache_tag" = "xnu-8796.101.5"
+"abi" = ["IOGPUFamily", "IOHIDFamily-2031.120.4", "IOMobileGraphicsFamily"]
+
+["ipsw"]
+"url" = "https://updates.cdn-apple.com/2025FallFCS/fullrestores/122-77006/1158E502-D76D-4226-AA06-ED5E30CD1111/iPhone10,3,iPhone10,6_16.7.16_20H392_Restore.ipsw"
+"product" = "iPhone10,3"
+"version" = "16.7.16"
+"build" = "20H392"
+"device_class" = "d22ap"
+"chip_id" = 32789
+"board_id" = 6
+"fetch" = ["KernelCache", "DeviceTree", "StaticTrustCache"]
+
+["kernel"]
+
+["kernel"."prelink"]
+"tool" = "kits/XnuPrelink/emit_prelink.py"
+"kernel" = "build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.unstripped"
+# sha256 of the decompressed arm64 kernelcache of iPhone10,3 16.7.16 (20H392).
+"kernelcache_sha256" = "2ec297bac95bcba01046fd0148e97e7e5885c05a6c18827f39f534ba375c1221"
+# The UniXNU source kernel reserves the prelinked-kext window 16 MiB below its
+# own __TEXT, so every original kext extent is rebased by -0x1000000.
+"slide" = "-0x1000000"
+"roots" = ["com.apple.AppleFSCompression.AppleFSCompressionTypeZlib", "com.apple.driver.AppleARMPlatform", "com.apple.driver.AppleARMWatchdogTimer", "com.apple.driver.AppleAudioClockLibs", "com.apple.driver.AppleEffaceableStorage", "com.apple.driver.AppleIISController", "com.apple.driver.AppleMobileFileIntegrity", "com.apple.driver.ApplePMGR", "com.apple.driver.IODARTFamily", "com.apple.filesystems.apfs", "com.apple.iokit.CoreAnalyticsFamily", "com.apple.iokit.IOAudio2Family", "com.apple.iokit.IOCECFamily", "com.apple.iokit.IOCryptoAcceleratorFamily", "com.apple.iokit.IOReportFamily", "com.apple.iokit.IOSlowAdaptiveClockingFamily", "com.apple.iokit.IOStorageFamily", "com.apple.kec.Libm", "com.apple.kec.corecrypto", "com.apple.kext.AppleMatch", "com.apple.kext.CoreTrust", "com.apple.security.AppleImage4", "com.apple.security.sandbox"]
+
+["payload"]
+
+["adt"]
+
+["adt"."root"]
+
+["adt"."root"."string"]
+"model" = "iPhone10,3"
+"target-type" = "D22"
+"compatible" = "D22AP"
+
+["adt"."chosen"]
+
+["adt"."chosen"."string"]
+"osenvironment" = "main"
+"crypto-hash-method" = "sha2-384"
+
+["adt"."chosen"."u32"]
+"ephemeral-storage" = 1
+"certificate-production-status" = 0
+"effective-production-status-ap" = 0
+"effective-production-status-sep" = 0
+"certificate-security-mode" = 1
+"effective-security-mode-ap" = 1
+"effective-security-mode-sep" = 1
+"security-domain" = 1
+"certificate-epoch" = 0
+"mix-n-match-prevention-status" = 0
+"amfi-only-platform-code" = 1
+"display-scale" = 3
+
+["adt"."chosen"."bytes"]
+"boot-manifest-hash" = "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+
+["adt"."chosen"."manifest-properties"."bytes"]
+"BNCH" = "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+
+["adt"."product"]
+
+["adt"."product"."string"]
+"product-name" = "iPhone X"
+"product-description" = "iPhone X"
+"artwork-device-idiom" = "phone"
+"artwork-display-gamut" = "P3"
+"compatible-device-fallback" = "iPhone9,2"
+
+["adt"."product"."u32"]
+"ephemeral-data-mode" = 1
+"artwork-device-subtype" = 2436
+"artwork-scale-factor" = 3
+
+["adt"."product"."bytes"]
+"product-id" = "fd079b298144a7deb4d7c87fef3eb474d8f0e7eb"
+
+["adt"."buttons"]
+["adt"."buttons"."strings"]
+"button-names" = ["hold", "voldown", "volup"]
+
+["adt"."buttons"."u32"]
+"home-button-type" = 2
+"opposed-power-vol-buttons" = 1
+
+["adt"."defaults"]
+["adt"."defaults"."u32"]
+"kern.maxvnodes" = 10000
+
+[userdata]
+# Disk images of this OS, in window order. SystemOS is the iOS 16 system cryptex;
+# it is optional so a build without that component still produces an OS window.
+windows = [{ name = "OS", component = "OS" }, { name = "SystemOS", component = "Cryptex1,SystemOS", optional = true }]

@@ -1,0 +1,110 @@
+schema_version = 2
+
+# Xiaomi Mi A2 Lite (daisy, 3/32), Qualcomm MSM8953 (Snapdragon 625).
+# Hardware values extracted from live postmarketOS DTB/dmesg/iomem (lk2nd).
+# Target image: unmodified iPhone X (iPhone10,3) / iOS 16.7.16 / 20H392, 4 KiB pages.
+# Cortex-A53 is ARMv8.0 without pointer authentication or PSTATE.PAN.
+
+[board]
+name = "daisy"
+soc = "MSM8953"
+soc_source = "msm8953"
+os_profile = "ios-16.7.16-20H392"
+description = "Xiaomi Mi A2 Lite (daisy, MSM8953, 8x Cortex-A53, 3 GiB RAM)"
+kit = "daisy"
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "SoftwareAES", "RamBlock", "AppleKeyStoreState", "XnuPrelink", "DarwinBoot"]
+
+[kernel]
+defconfig = "daisy_defconfig"
+config_fragments = ["arch:configs/common.config", "soc:configs/msm8953.config", "os:configs/ios.config"]
+patch_series = ["arch:patches/xnu/series", "soc:patches/xnu/series", "os:patches/xnu/series", "device:patches/xnu/series"]
+archives = [
+    "build-corecrypto-14.py",
+    "build-corecrypto-14.py --namespace",
+    "component:ArmDTPlatform",
+    "component:ArmCpu",
+    "component:SoftwareAES",
+    "build-software-aes-bindings.py",
+    "component:RamBlock",
+    "component:AppleKeyStoreState",
+    "build-ramblock-bindings-daisy.py",
+    "build-mockfs-fixture.py",
+    "build-libpthread-kernel.py",
+]
+
+[device_tree]
+source = "device:dts/daisy.dts"
+include_dirs = ["soc:dts"]
+
+[firmware]
+# Vendor-free Mu-Silicium UEFI (based on N1709/uefi-whyred, adapted for MSM8953 GICv2).
+# SimpleFbDxe publishes GOP directly over lk2nd's 1080x2280 RGB888 framebuffer at 0x90001000.
+# Booted via "fastboot boot" only; no phone partitions are overwritten.
+config = "daisy"
+dsc = "Platforms/Xiaomi/daisyPkg/daisy.dsc"
+fd = "Build/daisyPkg/{target}_CLANGPDB/FV/SILICIUM_UEFI.fd"
+preflight = ["scripts/build-daisy-dtb.py"]
+submodules = ["Common/Mu", "Common/Mu_OEM_Sample", "Silicium-ACPI", "Silicon/Silicium/OpensslPkg/Library/OpensslLib/openssl"]
+packages = [
+    "{uefi}",
+    "{uefi}/Platforms/Xiaomi",
+    "{tree}/package",
+    "{tree}/drivers/DarwinBoot",
+    "{edk2}",
+    "{uefi}/Common/Mu",
+    "{uefi}/Common/Mu_OEM_Sample",
+    "{uefi}/Silicon/Qualcomm",
+    "{uefi}/Silicon/Silicium",
+    "{uefi}/Silicium-ACPI",
+    "{uefi}/Silicium-ACPI/Platforms/Xiaomi",
+    "{uefi}/Silicium-ACPI/Silicon/Qualcomm",
+]
+
+[firmware.defines]
+ENABLE_SECUREBOOT = "0"
+
+[payload]
+volume = "DAISYESP"
+size_mib = 58
+loader = "firmware"
+title = "UniXNU"
+dram_size = "0xC0000000"
+panic_screen = true
+kernel_args = ["-v", "serial=0", "debug=0x144", "keepsyms=1", "wdt=-1"]
+
+[payload.adt]
+chip_id = "625"
+owned_memory_size = "0xB4000000"
+owned_memory_excluded_ranges = 32
+packed_data_ramdisk = false
+unique_chip_id = "required"
+root_match_volume_uuid = "DADD93F8-DBBF-4B17-A1DF-0F11E64172F7"
+
+[bootimg]
+dtb = "dts/daisy.dtb"
+base = 0x80000000
+kernel_offset = 0x8000
+ramdisk_offset = 0x01000000
+tags_offset = 0x100
+pagesize = 2048
+header_version = 0
+
+[bootimg.image]
+ramdisk_compression = "uefi-chunks"
+
+[userdata]
+first_lba = 0xe60000
+last_lba = 0x3a3dfdd
+lba_bytes = 512
+
+[package]
+unixnu = "../UniXNU"
+
+[package.defconfig]
+"ios-16.7.16-20H392" = "daisy_defconfig"
+
+# iOS 16.7.16 uses XNU 8796.141.3; use the os profile's curated patch series.
+[os_overrides."ios-16.7.16-20H392".kernel]
+patch_series = ["os:patches/xnu/series"]

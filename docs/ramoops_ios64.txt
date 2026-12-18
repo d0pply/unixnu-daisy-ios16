@@ -1,0 +1,1831 @@
+DAISY SMP: running=0 edge=0 step=[0,1,1,1,1,1,1,1] fail=[0,0,0,0,0,0,0,0] psci=[0,0,0,0,0,0,0,0]
+AMFI: PMGRAON latched to: ffffffff
+AMFI: Enabling developer mode since protected data is not available
+AMFI: finished: 1 1
+IOCPUInterruptController: not registry member at registerService()
+DAISY PMIC: S5(VDD_APC) ppid=0x120 apid=49 owner=EE0 vctl=0x00,0x9e (40448 mV?) en=0x80
+DAISY PMIC: S2 ppid=0x117 apid=95 owner=EE4 vctl=0x10,0x03 (784 mV?) en=0x80
+DAISY PMIC: S3 ppid=0x11a apid=92 owner=EE4 vctl=0xc9,0x04 (1225 mV?) en=0x80
+DAISY PMIC: PON ppid=0x8 apid=44 owner=EE0 vctl=0x0e,0x07 (1806 mV?) en=0x04
+DAISY OC: boosting S5(apid=49) to step=0xc8 (1000 mV)...
+DAISY OC: S5 wst=0x1 readback=0xc8 (1000 mV)
+DAISY OC: Cluster 0 switched to 1689 MHz (L=88, cfg0=0x501)
+DAISY OC: Cluster 1 switched to 1689 MHz (L=88, cfg1=0x501)
+DAISY CLK: target=800 c0=0x401->0x401 c1=0x401->0x401
+DAISY MMC: probing SDCC1 (want=userdata)...
+DAISY MMC: pre-clk AHB=0x2000cff1 APPS=0x00004ff1
+DAISY MMC: post-clk AHB=0x2000cff1 APPS=0x00004ff1
+DAISY MMC: SDCC1 alive, last CMD5, running mmc_card_init()...
+DAISY MMC: s0 pre-rcg CMD=0x00000000 CFG=0x00000205 CLKCTL=0x000f0007
+DAISY MMC: s1 rcg_set(50M)...
+DAISY MMC: s1b delay(10)...
+DAISY MMC: s2 MCI_POWER reset...
+DAISY MMC: s2b HC_MODE + VENDOR_SPEC...
+DAISY MMC: s3 set_clock(400K)...
+DAISY MMC: s4 CMD0/CMD1...
+DAISY MMC: ADMA2 enabled (cap0=0x342dc8b2 data=0x4f11f000 desc=0x4f13f040)
+DAISY VAR MMC: write self-test at LBA 0x2300000: ok
+DAISY VAR MMC: registered /dev/daisyvar0 (LBA 0x2000000, 1536 MiB, read-write)
+DAISY INPUT: PM8953 PON apid=44 ready
+VINCE MMC: "userdata" at sector 0xe60000, 22459 MiB, unknown, read-only (8-bit HS 50 MHz, PIO)
+DAISY RPM: found rpm_requests p=0 cid=4 flags=0x20f isz=88 half=1024 word=1
+DAISY RPM: initial state tx=0 rx=4
+DAISY RPM: opened state tx=2 rx=2
+DAISY RPM: L6(VDDIO 1.8V) enabled (ack len=20)
+DAISY RPM: L10(AVDD 2.85V) enabled (ack len=20)
+DAISY MMC: window "OS" at LBA 0xe60800 (5374 MiB)
+DAISY: NativeRamBlock registered eMMC OS window (11006019 sectors)
+DAISY MMC: window "SystemOS" at LBA 0x18e0000 (2616 MiB)
+dev_init:296: disk0s1 device accelerated crypto: 0 (compiled @ Jul 11 2025 15:52:26)
+dev_init:299: disk0s1 device_handle block size 4096 block count 1375744 features 0 internal 
+nx_mount:1224: disk0s1 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1553: disk0s1 checkpoint search: largest xid 255, best xid 255 @ 3
+nx_mount:1580: disk0s1 stable checkpoint indices: desc 2 data 4
+probe:3995: disk0s1 Caching extended container info for container disk0s1
+apfs_sysctl_register:1562: done registering sysctls.
+import_iboot_forwarded_roothash:3317: importing root hash (basesystem ? 0)...
+apfs_extract_root_hash_arm:12140: could not retrieve system-volume-auth-blob from device tree
+import_iboot_forwarded_roothash:3322: apfs_extract_root_hash_and_manifest failed with error: No such file or directory (2)
+DAISY: NativeRamBlock registered eMMC SystemOS window (5357568 sectors)
+dev_init:296: disk2 device accelerated crypto: 0 (compiled @ Jul 11 2025 15:52:26)
+dev_init:299: disk2 device_handle block size 4096 block count 669696 features 0 internal 
+nx_mount:1224: disk2 initializing cache w/hash_size 4096 and cache size 10064
+DAISY TOUCH: Goodix GT917D at 0x5d fw=0x501c max=1080x2280 cmd=0xff cfg9=0x55 cfg1=0x2a st=0x00 int=0
+nx_mount:1553: disk2 checkpoint search: largest xid 24, best xid 24 @ 9
+nx_mount:1580: disk2 stable checkpoint indices: desc 8 data 16
+probe:3995: disk2 Caching extended container info for container disk2
+com.apple.AppleFSCompressionTypeZlib load succeeded
+Setting up notifier for CoreAnalyticsHub
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">DADD93F8-DBBF-4B17-A1DF-0F11E64172F7</string></dict></dict>
+DAISY TOUCH: INT->1 rc=0 st=0x80
+DAISY TOUCH: st=0x80
+DAISY TOUCH: st=0x80
+DAISY TOUCH: st=0x80
+DAISY TOUCH: INT->0 rc=0 st=0x00
+Got boot device = IOService:/IOResources/NativeRamBlock/IOBlockStorageDriver/Native Owned RAM block storage Media/IOGUIDPartitionScheme/Untitled 1@1/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/SydneyUpdate20H392.D22D221OS@1
+BSD root: disk1s1, major 1, minor 3
+disk1s1: device is not readable.
+hfs_mountfs: buf_meta_bread failed with 13
+hfs_mount: hfs_mountfs returned error=13 for device unknown-dev
+hfs_mountroot failed: 13
+apfs_vfsop_mountroot:2745: apfs: mountroot called!
+dev_init:296: disk1 device accelerated crypto: 0 (compiled @ Jul 11 2025 15:52:26)
+dev_init:299: disk1 device_handle block size 4096 block count 1375744 features 0 internal solidstate
+nx_mount:1224: disk1 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1553: disk1 checkpoint search: largest xid 255, best xid 255 @ 3
+nx_mount:1580: disk1 stable checkpoint indices: desc 2 data 4
+apfs_vfsop_mount:2408: disk1 Promoter has been locked 
+apfs_find_named_root_snapshot_xid:1925: disk1s1 failed to retrieve default root snapshot xid: No such file or directory (2)
+apfs_find_named_root_snapshot_xid:1961: disk1s1 The global payload bytes pointer is NULL
+apfs_vfsop_mount:2447: disk1s1 failed to find named root snapshot: Need authenticator (81)
+apfs_log_mount_unmount:2039: disk1s1 mounting volume SydneyUpdate20H392.D22D221OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+handle_mount:765: disk1s1 vol-uuid: DADD93F8-DBBF-4B17-A1DF-0F11E64172F7 block size: 4096 block count: 1375744 (unencrypted; flags: 0x1; features: 8.0.12)
+handle_mount:778: disk1s1 setting dev block size to 4096 from 512
+nx_volume_group_update:7903: disk1s1 Volume SydneyUpdate20H392.D22D221OS is not in a volume group
+is_root_hash_authentication_required_ios:456: disk1s1 Release kext, booting xid: 0
+is_root_hash_authentication_required:540: disk1s1 Root Volume, root hash authentication is required
+DAISY: rootvp autherr=80 (read-only APFS mounted from eMMC, continuing to launchd)
+No POST boot-arg set.
+VM Swap Subsystem is ON
+Failed to open swap file 30
+vm_swap_create_file failed @ 267 secs
+DAISY: found SystemOS at /dev/disk3s1, mounting on /...
+dev_init:296: disk3 device accelerated crypto: 0 (compiled @ Jul 11 2025 15:52:26)
+dev_init:299: disk3 device_handle block size 4096 block count 669696 features 0 internal solidstate
+nx_mount:1224: disk3 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1553: disk3 checkpoint search: largest xid 24, best xid 24 @ 9
+nx_mount:1580: disk3 stable checkpoint indices: desc 8 data 16
+apfs_log_mount_unmount:2039: disk3s1 mounting volume SydneyUpdate20H392.D22D221SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:765: disk3s1 vol-uuid: 96096B28-B6DC-4BC7-9D3A-2632A0FE53F1 block size: 4096 block count: 669696 (unencrypted; flags: 0x1; features: 28.0.2)
+handle_mount:778: disk3s1 setting dev block size to 4096 from 512
+nx_volume_group_update:7897: disk3s1 Volume SydneyUpdate20H392.D22D221SystemCryptex role 0 Not a System or data volume
+DAISY: mounted SystemOS /dev/disk3s1 on / (union), dyld_flags=0x8 [ok rchg=1 d=0 a64=0/1 a64e=2 objc=0]
+DAISY VAR: eMMC hdr attrs=0x80000000 free=277190 (dirty=1 inconsistent=0 low=0)
+DAISY VAR: volume unhealthy, forcing clean reformat!
+DAISY VAR: formatting persistent 1536 MiB HFSX on eMMC /dev/daisyvar0...
+DAISY VAR: formatted /dev/daisyvar0 (71/12288 chunks written, 0 MiB RAM!)
+hfs: mounted Data on device daisyvar0
+DAISY VAR: mounted writable 1536 MiB HFS+ /dev/daisyvar0 on /private/var
+DAISY VAR: seeded /private/var skeleton + skip-setup plists (20H392, mobile=501)
+load_init_program: attempting to load /usr/appleinternal/sbin/launchd.development
+load_init_program: attempting to load /sbin/launchd
+shared_region: 0xbd46567c3e778a45 [1(launchd)] check_np(0x16f5b7ba0) vm_shared_region_start_address() failed
+shared_region: 0xbd46567c3e778a45 [1(launchd)] check_np(0x16f5b7130) vm_shared_region_start_address() failed
+SMP --- sample 0 (cpus=8 edge=0 free=2315MB act=0MB inact=6MB wire=184MB)
+DAISY SMP[0]: step=[0,7,7,7,7,7,7,7] fail=[0,0,0,0,0,0,0,0] psci=[0,0,0,0,0,0,0,0]
+com.apple.xpc.launchd|2026-12-11 02:52:57.315110 <Notice>: boot-mode set by sysctl: main
+com.apple.xpc.launchd|2026-12-11 02:52:57.324123 <Notice>: hello
+explicit release-type-set not supported without a monitor
+skip attaching fsw to lo0 using legacy TX modelcom.apple.xpc.launchd|2026-12-11 02:52:57.324341 <Notice>: Darwin Bootstrapper Version 7.0.0: Thu Feb  1 20:33:09 PST 2024; root:libxpc_executables-2462.140.4.702.1~1/launchd/RELEASE_ARM64
+com.apple.xpc.launchd|2026-12-11 02:52:57.324486 <Notice>: boot-args = smp=1 armcpu-self-ipi=1 aks=1 daisymhz=800 daisyoc=1689 vincefb_fill=1 sweetfb_noconsole=1 sweetsample=SpringBoard,lsd daisy_permissive_sb=1 vm_compressor=2 -v serial=0 debug=0x144 keepsyms=1 wdt=-1
+com.apple.xpc.launchd|2026-12-11 02:52:57.334342 (system) <Notice>: entering ondemand mode
+com.apple.xpc.launchd|2026-12-11 02:52:57.334655 (system) <Notice>: created
+com.apple.xpc.launchd|2026-12-11 02:52:57.336175 (fsck) <Notice>: Doing boot task
+failed to get filesystem info
+fsck: not booting main or diagnostic OS. Skipping fsck on OS container
+com.apple.xpc.launchd|2026-12-11 02:52:58.279580 (mount-phase-1) <Notice>: Doing boot task
+failed to get filesystem info
+failed to get filesystem info
+mount: data volume missing, but not required in env: 0
+DT_get_fstab_entries:11098: failed to get filesystem entry at: /filesystems/fstab
+ERROR: BindFS bindfs_mount: lookup of /private/preboot/000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/usr/standalone/firmware failed error: 2
+com.apple.xpc.launchd|2026-12-11 02:52:58.417570 (data-protection) <Notice>: Doing boot task
+init_data_protection: No SEP present on this device
+com.apple.xpc.launchd|2026-12-11 02:52:59.705526 (finish-obliteration) <Notice>: Doing boot task
+Obliterator: In INIT check
+Fri Dec 11 02:53:00 2026: checkOblitNVRAMkey: IORegistryEntryGetProperty failed, may be does not exist [gF: 0x0000000000000000]
+Obliterator: No obliteration needed, continue booting, returning 0
+com.apple.xpc.launchd|2026-12-11 02:53:00.169876 (detect-installed-roots) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:00.171682 <Notice>: No cookie from system volume
+com.apple.xpc.launchd|2026-12-11 02:53:00.171942 <Notice>: No cookie: /private/preboot/000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/.roots-installed
+com.apple.xpc.launchd|2026-12-11 02:53:00.172002 (commit-boot-mode) <Notice>: DoCRASH launchd[6] sig 1 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100848000
+CRASH launchd pc 0x1eac21538 lr 0x1eac21f54 sp 0x16f7468b0 far 0x100884f94
+CRASH launchd x0 0x16f746eb4 x1 0x12bd085f0 x2 0x16f7468b0 x3 0x12d0043b0
+CRASH launchd x1 str: /usr/libexec/HorizonSetup
+CRASH launchd bt 0x1b6263f38 0x100887e20 0x100888200 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ad70 0x1b6154dc8
+ing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:00.172048 <Notice>: boot-mode committed: main
+com.apple.xpc.launchd|2026-12-11 02:53:00.172091 (restore-datapartition) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:00.216981 (restore-datapartition) <Notice>: optional boot task not present
+com.apple.xpc.launchd|2026-12-11 02:53:00.217165 (mount-phase-2) <Notice>: Doing boot task
+failed to get filesystem info
+failed to get filesystem info
+mount: data volume missing, but not required in env: 0
+DT_get_fstab_entries:11098: failed to get filesystem entry at: /filesystems/fstab
+ERROR: BindFS bindfs_mount: lookup of /private/var/hardware/Pearl/System/Library/Pearl/ReferenceFrames failed error: 2
+ERROR: BindFS bindfs_mount: lookup of /private/var/hardware/FactoryData/System/Library/Caches/com.apple.factorydata failed error: 2
+com.apple.xpc.launchd|2026-12-11 02:53:00.422008 (init-with-data-volume) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:00.459269 (MSUEarlyBootTask) <Notice>: Doing boot task
+CRASH MSUEarlyBootTask[9] sig 1 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100a79000
+CRASH MSUEarlyBootTask pc 0x1eac21538 lr 0x1eac21f54 sp 0x16f384d00 far 0x10100a208
+CRASH MSUEarlyBootTask x0 0x16f384de4 x1 0x100a8264b x2 0x16f384d00 x3 0x16f386520
+CRASH MSUEarlyBootTask x1 str: /usr/local/bin/snapshottool
+CRASH MSUEarlyBootTask bt 0x100a80bb8 0x100a7e9c0 0x1ccc30344 0x0
+MSUEarlyBootTask: MSUEarlyBootTask running
+main: Content from the ramdisk will be present at /private/var/MobileSoftwareUpdate//000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-MSUData if it exists
+MSUEarlyBootTask: I have nothing to do. Goodbye!!
+com.apple.xpc.launchd|2026-12-11 02:53:01.125006 (fips) <Notice>: Doing boot task
+About to call the FIPS_POST function in the corecrypto.dylib
+Tracing: disabled
+FIPSPOST_USER [7135328639] fipspost_post:152: [FIPSPOST][Module-ID] Apple corecrypto Module v13.0 [Apple ARM, User, Software, SL1]
+FIPSPOST_USER [7135586802] fipspost_post:160: PASSED: (0 ms) - fipspost_post_hmac
+FIPSPOST_USER [7135870643] fipspost_post:164: PASSED: (2 ms) - fipspost_post_integrity
+FIPSPOST_USER [7136114830] fipspost_post:168: PASSED: (0 ms) - fipspost_post_indicator
+FIPSPOST_USER [7136351847] fipspost_post:169: PASSED: (0 ms) - fipspost_post_aes_ecb
+FIPSPOST_USER [7136589829] fipspost_post:170: PASSED: (0 ms) - fipspost_post_aes_cbc
+FIPSPOST_USER [7137114781] fipspost_post:171: PASSED: (15 ms) - fipspost_post_rsa_sig
+FIPSPOST_USER [7137870500] fipspost_post:172: PASSED: (27 ms) - fipspost_post_ecdsa
+FIPSPOST_USER [7138122325] fipspost_post:173: PASSED: (1 ms) - fipspost_post_ecdh
+FIPSPOST_USER [7138356437] fipspost_post:174: PASSED: (0 ms) - fipspost_post_aes_ccm
+FIPSPOST_USER [7138585818] fipspost_post:175: PASSED: (0 ms) - fipspost_post_aes_cmac
+FIPSPOST_USER [7138816216] fipspost_post:176: PASSED: (0 ms) - fipspost_post_hkdf
+FIPSPOST_USER [7139757057] fipspost_post:177: PASSED: (37 ms) - fipspost_post_pbkdf
+FIPSPOST_USER [7139984540] fipspost_post:178: PASSED: (0 ms) - fipspost_post_drbg_hmac
+FIPSPOST_USER [7140210384] fipspost_post:180: PASSED: (0 ms) - fipspost_post_kdf_ctr
+FIPSPOST_USER [7140433577] fipspost_post:181: PASSED: (0 ms) - fipspost_post_aes_gcm
+FIPSPOST_USER [7140655015] fipspost_post:182: PASSED: (0 ms) - fipspost_post_aes_xts
+FIPSPOST_USER [7140877758] fipspost_post:183: PASSED: (0 ms) - fipspost_post_tdes_ecb
+FIPSPOST_USER [7141098511] fipspost_post:184: PASSED: (0 ms) - fipspost_post_drbg_ctr
+FIPSPOST_USER [7142335100] fipspost_post:186: PASSED: (53 ms) - fipspost_post_ffdh
+FIPSPOST_USER [7143133114] fipspost_post:187: PASSED: (30 ms) - fipspost_post_rsa_enc_dec
+FIPSPOST_USER [7143348905] fipspost_post:206: all tests PASSED (417 ms)
+Returned from calling the FIPS_POST function in the corecrypto.dylib: result = true
+com.apple.xpc.launchd|2026-12-11 02:53:01.619818 (keybag) <Notice>: Doing boot task
+****** DEVICE HAS EPHEMERAL DATA VOLUME, SKIP INIT ****
+com.apple.xpc.launchd|2026-12-11 02:53:02.048806 (usermanagerd) <Notice>: Doing boot task
+****** DEVICE HAS EPHEMERAL DATA VOLUME, SKIP INIT ****
+com.apple.xpc.launchd|2026-12-11 02:53:02.324029 (dirs_cleaner) <Notice>: Doing boot task
+Couldn't build index for com.apple.dirs_cleaner: Not eligible for acceleration
+dc_reset: /tmp: Invalid argument
+dc_reset: /var/run: Invalid argument
+[System Event] [7158557274] [INFO] [Subsystem: launchd] [Event: fsck] Doing boot task
+[System Event] [7158780365] [INFO] [Subsystem: launchd] [Event: mount-phase-1] Doing boot task
+[System Event] [7159004358] [INFO] [Subsystem: launchd] [Event: data-protection] Doing boot task
+Couldn't build index for com.apple.init_featureflags: Not eligible for acceleration
+[System Event] [7159445124] [INFO] [Subsystem: launchd] [Event: finish-obliteration] Doing boot task
+[System Event] [7159668448] [INFO] [Subsystem: launchd] [Event: detect-installed-roots] Doing boot task
+[System Event] [7159892805] [INFO] [Subsystem: launchd] [Event: commit-boot-mode] Doing boot task
+[System Event] [7160116696] [INFO] [Subsystem: launchd] [Event: restore-datapartition] Doing boot task
+[System Event] [7160339069] [INFO] [Subsystem: launchd] [Event: restore-datapartition] optional boot task not present
+[System Event] [7160562135] [INFO] [Subsystem: launchd] [Event: mount-phase-2] Doing boot task
+[System Event] [7160783632] [INFO] [Subsystem: launchd] [Event: init-with-data-volume] Doing boot task
+[System Event] [7161004329] [INFO] [Subsystem: launchd] [Event: MSUEarlyBootTask] Doing boot task
+[System Event] [7161223285] [INFO] [Subsystem: launchd] [Event: fips] Doing boot task
+[System Event] [7161438955] [INFO] [Subsystem: launchd] [Event: keybag] Doing boot task
+[System Event] [7161652677] [INFO] [Subsystem: launchd] [Event: usermanagerd] Doing boot task
+[System Event] [7161865824] [INFO] [Subsystem: launchd] [Event: dirs_cleaner] Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:02.385519 <Notice>: launchd logging initialized. name: com.apple.xpc.launchd pid: 1
+com.apple.xpc.launchd|2026-12-11 02:53:02.385536 (xpcroleaccountd) <Notice>: Doing boot task
+[System Event] [7162500971] [INFO] [Subsystem: launchd] [Event: xpcroleaccountd] Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:02.410996 (init_featureflags) <Notice>: Doing boot task
+[System Event] [7162926390] [INFO] [Subsystem: launchd] [Event: init_featureflags] Doing boot task
+com.apple.xpc.launchd|2026-12-11 02:53:03.236189 (auearlyboot) <Notice>: Doing boot task
+[System Event] [7175060506] [INFO] [Subsystem: launchd] [Event: auearlyboot] Doing boot task
+auearlyboot: -[FudEarlyBoot doFUDEarlyBoot:](): Starting Early Boot
+auearlyboot: -[AppleFirmwareUpdateController getEarlyBootListInternal:]: Pending critical earlyBoot entries (
+)
+auearlyboot: No Early Boot Accessories
+auearlyboot: -[FudEarlyBoot calculateTimeTakenForEarlyBootEntries] Time Taken to wait for critical earlyBoot entries: 0.000000 sec
+auearlyboot: -[FudEarlyBoot doFUDEarlyBoot:](): End Early Boot
+auearlyboot: Exitng Early Boot
+com.apple.xpc.launchd|2026-12-11 02:53:03.505138 (tzinit) <Notice>: Doing boot task
+[System Event] [7180224829] [INFO] [Subsystem: launchd] [Event: tzinit] Doing boot task
+tzinit: Bad zoneinfo link : No such file or directory
+tzinit: Invalid current symlinks; resetting to system partition: No such file or directory
+tzinit: localtime link invalid; resetting to America/Los_Angeles: No such file or directory
+Couldn't build index for com.apple.prng_seedctl: Not eligible for acceleration
+kern.prng.user_reseed_count: (-1) (2) No such file or directory
+com.apple.xpc.launchd|2026-12-10 18:53:03.580764 (finish-restore) <Notice>: Doing boot task
+failed to load kernel prng seed: (-76) (2) No such file or directory
+[System Event] [7183428592] [INFO] [Subsystem: launchd] [Event: finish-restore] Doing boot task
+com.apple.xpc.launchd|2026-12-10 18:53:03.594833 (finish-demo-restore) <Notice>: Doing boot task
+failed to load virtual random: (-147) (-536870212)
+[System Event] [7184064112] [INFO] [Subsystem: launchd] [Event: finish-demo-restore] Doing boot task
+com.apple.xpc.launchd|2026-12-10 18:53:03.623753 (sysstatuscheck) <Notice>: Doing boot task
+[System Event] [7184702766] [INFO] [Subsystem: launchd] [Event: sysstatuscheck] Doing boot task
+com.apple.xpc.launchd|2026-12-10 18:53:03.638762 (prng_seedctl) <Notice>: Doing boot task
+[System Event] [7185138098] [INFO] [Subsystem: launchd] [Event: prng_seedctl] Doing boot task
+com.apple.xpc.launchd|2026-12-10 18:53:03.742855 (launchd_cache_loader) <Notice>: Doing boot task
+[System Event] [7185576072] [INFO] [Subsystem: launchd] [Event: launchd_cache_loader] Doing boot task
+0 Found valid port: 7683 Valid: 1
+1 Found valid port: 0 Valid: 0
+2 Found valid port: 0 Valid: 0
+Using default cache paths
+Code: /System/Library/xpc/launchd.plist Sig: /System/Library/xpc/launchd.plist.sig
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Process 22 is checking if a cdhash is in the trust cache
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Returning IOReturn 0x0 to process 22
+cdhash: {length = 20, bytes = 0x17f4f2e748701d9e2d79ec16fdfd96a76e528bc2} is trusted
+Attached signature to file, checking ...
+Trying to send bytes to launchd: 7683 4096
+Sending validated cache to launchd
+Cache sent to launchd successfully
+com.apple.xpc.launchd|2026-12-10 18:53:05.315380 <Notice>: launchd UUID: 5C15DB07-B3BC-3DF3-B62F-3E498B993B8E
+com.apple.xpc.launchd|2026-12-10 18:53:05.315490 (boot) <Notice>: Early boot complete. Continuing system boot.
+[System Event] [7215202612] [INFO] [Subsystem: launchd] [Event: boot] Early boot complete. Continuing system boot.
+Couldn't build index for com.apple.distnoted: Not eligible for acceleration
+SMP --- sample 1 (cpus=8 edge=0 free=1490MB act=116MB inact=96MB wire=206MB)
+DAISY SMP[1]: step=[0,7,7,7,7,7,7,7] fail=[0,0,0,0,0,0,0,0] psci=[0,0,0,0,0,0,0,0]
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1a86ccd98 lr 0x1a86d4e2c bt 0x1a86d4e2c 0x1a86e5910 0x1a86d4a88 0x1a86d331c 0x1ccc20ddc 0x1ccc5a968 0x1ccc321cc 0x1ccc302e0 0x0
+SWEET WDT: watchdogd sel 0 in 0/0 out 1/0 -> ok
+KextLog: driverkitd is not active
+KextLog: Loading FileSet KC(s)
+KextLog: driverkitd is active
+SWEET FB: open by IOMFB_FDR_Loader type 0
+DAISY EXIT: watchdogd[50] sig=0 status=0 ns=0 code=0x0
+Couldn't build index for com.apple.osanalytics.OTATaskingAgent: Not eligible for acceleration
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">ApplePearlSEPDriver</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: path IOService:/IOResources/AppleKeyStore -> none
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleKeyStore</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleKeyStore
+IOK backboardd: path IODeviceTree:/arm-io/pearl-sep -> none
+IOK backboardd: matchN <dict ID="0"><key>IOProviderClass</key><string ID="1">IOAccessoryManager</string><key>IOServiceNotificationUser</key><true/></dict> -> 0
+SWEET HID: SweetHIDTouch open by IOHIDEventServiceUserClient -> 1
+SWEET HID: SweetHIDButtons open by IOHIDEventServiceUserClient -> 1
+IOK backboardd: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">marconi-bt</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">bluetooth</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBluetooth
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+SWEET FB: open by MobileGestaltHelper type 0
+SWEET FB: MobileGestaltHelper sel 8 in 0/0 out 2/0 -> 0x0
+SWEET FB: MobileGestaltHelper sel 28 in 0/0 out 1/0 -> 0x0
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+SWEET FB: open by backboardd type 0
+SWEET FB: backboardd sel 57 in 0/0 out 1/0 -> 0x0
+process mediaserverd[28] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+SWEET FB: backboardd sel 15 in 2/0 out 1/0 -> 0x0
+SWEET FB: backboardd sel 22 in 1/0 out 0/0 -> 0x0
+SWEET FB: backboardd sel 29 in 0/0 out 0/8 -> 0x0
+SWEET FB: backboardd sel 33 in 1/0 out 0/0 -> 0x0
+SWEET FB: backboardd sel 79 in 2/0 out 0/1580 -> 0x0
+IOK backboardd: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleM2ScalerCSCDriver</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: match1 <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>backlight-control</key><true/></dict><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: path IODeviceTree:/arm-io/disp0 -> IOPlatformDevice
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleCLCD</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleCLCD
+SWEET FB: backboardd sel 74 in 1/0 out 1/64 -> 0x0
+IOK backboardd: path IODeviceTree:/backlight -> none
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Process 99 is checking if a cdhash is in the trust cache
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Returning IOReturn 0x0 to process 99
+com.apple.xpc.launchd|2026-12-10 18:54:18.474946 (user/501/com.apple.WebBookmarks.webbookmarksd [126]) <Error>: Missing executable detected. Job: 'com.apple.WebBookmarks.webbookmarksd' Executable: '/System/Cryptexes/App/usr/libexec/webbookmarksd'
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Process 99 is checking if a cdhash is in the trust cache
+static IOReturn AppleMobileFileIntegrityUserClient::isCdhashInTrustCache(OSObject *, void *, IOExternalMethodArguments *): Returning IOReturn 0x0 to process 99
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+ifnet_attach: Waiting for all kernel threads created for interface utun0 to get scheduled at least once.
+ifnet_attach: All kernel threads created for interface utun0 have been scheduled at least once. Proceeding.
+_dlil_attach_flowswitch_nexus: not attaching flowswitch to utun0
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+Invalid denylist
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[88] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+DAISY EXIT: watchdogd[170] sig=0 status=0 ns=0 code=0x0
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+CRASH CommCenter[88] sig 11 code 0x100000001 sub 0x0 slide 0x2860c000 mh 0x101035000
+CRASH CommCenter pc 0x1fa1afb74 lr 0x1bcd1e1b0 sp 0x16fade6e0 far 0x0
+CRASH CommCenter x0 0x0 x1 0xb x2 0x21b50b872 x3 0x102d2e3b8
+CRASH CommCenter x2 str: Report throughput for network interfaces
+CRASH CommCenter bt 0x1bcd1e1b0 0x21b509f1c 0x101a639e8 0x1b61a4780 0x1b614673c 0x1b61587ac 0x1b614a168 0x1b614ad70
+CRASH CommCenter reason ns 2 code 0xb: (none)
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[182] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: open #1 by mediaserverd type 0
+SWEET SURF: mediaserverd sel 13
+SWEET SURF: mediaserverd create id 2 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+SWEET SURF: mediaserverd trap 0
+SWEET SURF: mediaserverd sel 27
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SMP --- sample 2 (cpus=8 edge=0 free=318MB act=666MB inact=152MB wire=273MB)
+DAISY SMP[2]: step=[0,7,7,7,7,7,7,7] fail=[0,0,0,0,0,0,0,0] psci=[0,0,0,0,0,0,0,0]
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SMP lsd[99] slide 0x2860c000 mh 0x1004c1000
+SMP lsd t0 pc 0x1eac1d538 lr 0x1b6162454 bt 0x1b6162e00 0x1b6151ab4 0x1b61516ec 0x1aa31cea8 0x1aa316654 0x1b61a4780 0x1b614564c 0x1aa2f8b44 0x1ccc30344 0x0
+SMP lsd t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t3 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t4 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b6144ca0 0x1aa2d3990 0x1aa2d38c4 0x1a97f2940 0x1a9cccf4c 0x1a9cce584 0x1a9cce084 0x1fa1fb788 0x1fa1fbb68 0x1b61a4834
+SMP lsd t5 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1ed248c88 0x1ed25aa54 0x1c4fd0dc4 0x1ed25a780 0x1d97ef024
+SMP lsd t6 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b6144ca0 0x1aa316bfc 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0 0x1fa1a6720
+SMP lsd t7 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t8 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t9 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t10 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t11 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t12 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b62d3ad4 0x1b62d6590 0x1b62d7374 0x1b6305040 0x1b630437c 0x1cac83a4c 0x1cac83db8 0x1b61a4780
+SMP SpringBoard t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+Couldn't build index for com.apple.coresymbolicationd: Not eligible for acceleration
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+ifnet_attach: Waiting for all kernel threads created for interface utun1 to get scheduled at least once.
+ifnet_attach: All kernel threads created for interface utun1 have been scheduled at least once. Proceeding.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+_dlil_attach_flowswitch_nexus: not attaching flowswitch to utun1
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: matchN <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>Depth</key><integer size="32" ID="2">0x0</integer><key>Vendor ID</key><integer size="32" ID="3">0x5ac</integer></dict><key>IOProviderClass</key -> 0
+IOK backboardd: matchN <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleHPMDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> 0
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: matchN <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>backlight-control</key><true/></dict><key>IOServiceNotificationUser</key><true/></dict> -> 0
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+SWEET FB: open by thermalmonitord type 0
+SWEET FB: thermalmonitord sel 78 in 2/1788 out 0/0 -> 0x0
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AGXAccelerator</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+DAISY WLED: PMI8950 WLED_CTRL ppid=0x3d8 apid=6 ready
+SWEET FB: display on
+SWEET FB: backboardd sel 12 in 1/0 out 0/0 -> 0x0
+SWEET FB: backboardd sel 79 in 2/0 out 0/40 -> 0x0
+SWEET FB: backboardd sel 6 in 3/0 out 0/0 -> 0x0
+SWEET FB: backboardd sel 27 in 0/0 out 0/3084 -> 0x0
+SWEET FB: backboardd sel 17 in 0/3084 out 0/0 -> 0x0
+SWEET FB: backboardd sel 84 in 0/4 out 0/0 -> 0x0
+SWEET FB: backboardd sel 50 in 2/0 out 0/0 -> 0x0
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AGXAccelerator</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">IOCoreSurfaceRoot</string><key>IOServiceNotificationUser</key><true/></dict> -> IOCoreSurfaceRoot
+SWEET SURF: open #2 by backboardd type 0
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+SWEET FB: backboardd sel 68 in 1/8 out 0/0 -> 0x0
+IOK backboardd: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK backboardd: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">aop-smart-cover</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK backboardd: path IODeviceTree:/buttons -> IOPlatformDevice
+SWEET SURF: backboardd create id 3 1125x2436 fmt 0x42475241 bpe 4 bpr 4608 planes 0 size 11227136 keys 11 -> 0x0
+SWEET SURF: backboardd sel 9
+SWEET SURF: backboardd sel 5
+SWEET SURF: backboardd trap 2
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+SWEET SURF: backboardd trap 3
+SWEET FB: backboardd sel 4 in 0/0 out 1/0 -> 0x0
+SWEET FB: backboardd sel 68 in 1/8 out 0/0 -> 0x0
+SWEET FB: backboardd sel 5 in 0/1132 out 0/0 -> 0x0
+SWEET FB: backboardd sel 3 in 2/0 out 1/0 -> 0x0
+SWEET SURF: backboardd sel 34
+SWEET FB: backboardd sel 55 in 1/72 out 0/0 -> 0x0
+IOK backboardd: path IODeviceTree:/buttons -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: backboardd create id 4 1125x2436 fmt 0x42475241 bpe 4 bpr 4608 planes 0 size 11227136 keys 11 -> 0x0
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK backboardd: path IODeviceTree:/buttons -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+SWEET FB: swap 3 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK backboardd: path IODeviceTree:/product -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK SpringBoard: path IODeviceTree:/arm-io/pearl-sep -> none
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleKeyStore</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleKeyStore
+IOK SpringBoard: path IOService:/IOResources/AppleKeyStore -> none
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleKeyStore</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleKeyStore
+IOK SpringBoard: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK SpringBoard: path IODeviceTree:/buttons -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK backboardd: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET FB: swap 4 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 5 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[212] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[225] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SMP --- sample 3 (cpus=8 edge=0 free=219MB act=833MB inact=92MB wire=313MB)
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+SMP lsd[99] slide 0x2860c000 mh 0x1004c1000
+SMP lsd t0 pc 0x1eac1d538 lr 0x1b6162454 bt 0x1b6162e00 0x1b6151ab4 0x1b61516ec 0x1aa31cea8 0x1aa316654 0x1b61a4780 0x1b614564c 0x1aa2f8b44 0x1ccc30344 0x0
+SMP lsd t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t3 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t4 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b6144ca0 0x1aa2d3990 0x1aa2d38c4 0x1a97f2940 0x1a9cccf4c 0x1a9cce584 0x1a9cce084 0x1fa1fb788 0x1fa1fbb68 0x1b61a4834
+SMP lsd t5 pc 0x1eac1e7b0 lr 0x1eac1e994 bt 0x1b6253e84 0x1af43b8d4 0x1af449c80 0x1af43e588 0x1af480688 0x1af4486fc 0x1b6ae59c4 0x1b6ae1500 0x1fa5fe384 0x1fa600228
+SMP lsd t6 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b6144ca0 0x1aa316bfc 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0 0x1fa1a6720
+SMP lsd t7 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t8 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t9 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t10 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t11 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1eac1dad0 lr 0x1fa10dd08 bt 0x1aa2957b8 0x1aa1fcbc0 0x1aa2c2238 0x1aa1ebbb8 0x1aa1ebb20 0x219204c64 0x1b635b0f4 0x219204bf4 0x2192046c4 0x21920464c
+SMP SpringBoard t1 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b06e0 0x1a97b061c 0x1aa2bcf4c
+SMP SpringBoard t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t3 pc 0x0 lr 0x0 bt
+Process[225] crashed: CommCenter. Too many corpses being created.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[233] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+Process[233] crashed: CommCenter. Too many corpses being created.
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process lsd[99] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[239] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+IOK SpringBoard: path IODeviceTree:/product/camera -> none
+IOK SpringBoard: path IODeviceTree:/arm-io/disp0 -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleCLCD</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleCLCD
+ifnet_attach: Waiting for all kernel threads created for interface utun2 to get scheduled at least once.
+ifnet_attach: All kernel threads created for interface utun2 have been scheduled at least once. Proceeding.
+_dlil_attach_flowswitch_nexus: not attaching flowswitch to utun2
+_dlil_attach_flowswitch_nexus: not attaching flowswitch to utun2
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AGXAccelerator</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+Process[239] crashed: CommCenter. Too many corpses being created.
+IOK SpringBoard: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+SWEET FB: display off
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io/sep -> none
+process contextstored[55] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/arm-io/isp -> none
+IOK SpringBoard: path IODeviceTree:/options -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/options -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product/haptics -> none
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPMPowerSource</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBattery
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleCredentialManager</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+IOK SpringBoard: match1 <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>backlight-control</key><true/></dict><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: path IODeviceTree:/buttons -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+Process[249] crashed: CommCenter. Too many corpses being created.
+SWEET FB: open by PosterBoard type 0
+SWEET FB: open by PosterBoard type 0
+CRASH assetsd[231] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x1007e4000
+CRASH assetsd pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f831cd0 far 0x20747ee28
+CRASH assetsd x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH assetsd bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ea3d4 0x1b61a4794 0x1b614673c
+CRASH assetsd reason ns 2 code 0x6: (none)
+Process[231] crashed: assetsd. Too many corpses being created.
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">sdio</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">wlan</string><key>IOServiceNotificationUser</key><true/></dict> -> IONetworkController
+IOK SpringBoard: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">bluetooth</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBluetooth
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+Process[273] crashed: assetsd. Too many corpses being created.
+CRASH SiriTTSSynthesiz[275] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x1011c5000
+CRASH SiriTTSSynthesiz pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16ec38ea0 far 0x20747ee28
+CRASH SiriTTSSynthesiz x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH SiriTTSSynthesiz bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)
+Process[275] crashed: SiriTTSSynthesiz. Too many corpses being created.
+CRASH FPSpotlightIndex[276] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x1005b6000
+CRASH FPSpotlightIndex pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f847ec0 far 0x20747ee28
+CRASH FPSpotlightIndex x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH FPSpotlightIndex bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH FPSpotlightIndex reason ns 2 code 0x6: (none)
+Process[276] crashed: FPSpotlightIndex. Too many corpses being created.
+process duetexpertd[259] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process suggestd[230] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleKeyStore</string><key>IOServiceNotificationUser</key><true/></dict> -> AppleKeyStore
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPMPowerSource</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBattery
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">marconi-bt</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: match1 <dict ID="0"><key>IONameMatch</key><string ID="1">bluetooth</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBluetooth
+IOK SpringBoard: path IODeviceTree:/buttons -> IOPlatformDevice
+CRASH mediaserverd[28] sig 11 code 0x100000001 sub 0x0 slide 0x2860c000 mh 0x100bb2000
+CRASH mediaserverd pc 0x0 lr 0x1bd14458c sp 0x16fa23fe0 far 0x0
+CRASH mediaserverd x0 0x0 x1 0xb71 x2 0x10 x3 0x16fa22c90
+CRASH mediaserverd bt 0x1bd144924 0x1bcfed884 0x1bcfaf114 0x1bcfaef10 0x1ca772508 0x1ca772800 0x1b61a4780 0x1b6151830
+CRASH mediaserverd reason ns 2 code 0xb: (none)
+Process[28] crashed: mediaserverd. Too many corpses being created.
+IOK SpringBoard: path IODeviceTree:/options -> IOPlatformDevice
+process mediaserverd[283] denied attempt to escape CPU monitor (missing required entitlement).
+IOK SpringBoard: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">AppleSPUTimesync</string><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: match1 <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>backlight-control</key><true/></dict><key>IOServiceNotificationUser</key><true/></dict> -> none
+IOK SpringBoard: path IODeviceTree:/chosen -> IOPlatformDevice
+IOK SpringBoard: path IOPower:/IOPowerConnection/IOPMrootDomain -> IOPMrootDomain
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product/audio -> none
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: path IODeviceTree:/product/camera -> none
+CRASH KonaSynthesizer[284] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100b68000
+CRASH KonaSynthesizer pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f295ea0 far 0x20747ee28
+CRASH KonaSynthesizer x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH KonaSynthesizer bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH KonaSynthesizer reason ns 2 code 0x6: (none)
+Process[284] crashed: KonaSynthesizer. Too many corpses being created.
+SWEET FB: display on
+SWEET FB: backboardd sel 79 in 2/0 out 0/40 -> 0x0
+SWEET FB: swap 8 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+Process[286] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[287] crashed: KonaSynthesizer. Too many corpses being created.
+SWEET SURF: open #3 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 5 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+Process[283] crashed: mediaserverd. Too many corpses being created.
+IOK SpringBoard: path IODeviceTree:/buttons -> IOPlatformDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPlatformExpertDevice</string><key>IOServiceNotificationUser</key><true/></dict> -> IOPlatformExpertDevice
+IOK SpringBoard: match1 <dict ID="0"><key>IOProviderClass</key><string ID="1">IOPMPowerSource</string><key>IOServiceNotificationUser</key><true/></dict> -> SweetBattery
+CRASH MacinTalkAUSP[289] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100cc0000
+CRASH MacinTalkAUSP pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f13dec0 far 0x20747ee28
+CRASH MacinTalkAUSP x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH MacinTalkAUSP bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)
+Process[289] crashed: MacinTalkAUSP. Too many corpses being created.
+CRASH ContactsCoreSpot[291] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100d7c000
+CRASH ContactsCoreSpot pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f081e80 far 0x20747ee28
+CRASH ContactsCoreSpot x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH ContactsCoreSpot bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH ContactsCoreSpot reason ns 2 code 0x6: (none)
+Process[291] crashed: ContactsCoreSpot. Too many corpses being created.
+Process[290] crashed: SiriTTSSynthesiz. Too many corpses being created.
+IOK SpringBoard: path IODeviceTree:/product -> IOPlatformDevice
+Process[293] crashed: MacinTalkAUSP. Too many corpses being created.
+IOK SpringBoard: match1 <dict ID="0"><key>IOPropertyMatch</key><dict ID="1"><key>name</key><string ID="2">gyro</string></dict><key>IOServiceNotificationUser</key><true/></dict> -> none
+Process[280] crashed: CommCenter. Too many corpses being created.
+SWEET SURF: open #4 by SpringBoard type 0
+SWEET SURF: SpringBoard create id 6 272x184 fmt 0x42475241 bpe 4 bpr 1088 planes 0 size 200704 keys 6 -> 0x0
+SWEET SURF: SpringBoard create id 7 312x202 fmt 0x4c413038 bpe 2 bpr 640 planes 0 size 131072 keys 6 -> 0x0
+SWEET SURF: SpringBoard create id 8 230x186 fmt 0x4c413038 bpe 2 bpr 480 planes 0 size 90112 keys 6 -> 0x0
+CRASH maild[141] sig 9 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100564000
+CRASH maild pc 0x1eac1d030 lr 0x1eac2eb18 sp 0x16f895970 far 0x101827000
+CRASH maild x0 0x10004005 x1 0x40700420e x2 0x0 x3 0xa103
+CRASH maild bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b06e0
+CRASH maild reason ns 17 code 0x0: Mail app was uninstalled
+SWEET SURF: SpringBoard sel 35
+CRASH com.apple.mobile[292] sig 9 code 0x0 sub 0x0 slide 0x2860c000 mh 0x1012f7000
+CRASH com.apple.mobile pc 0x1eac1d030 lr 0x1eac2eb18 sp 0x16eb07820 far 0x16ec96e45
+CRASH com.apple.mobile x0 0x10004005 x1 0x507000806 x2 0x200000000 x3 0x1b0300000000
+CRASH com.apple.mobile bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x1fa203840
+CRASH com.apple.mobile reason ns 2 code 0x9: (none)
+process mediaserverd[298] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+Process[299] crashed: KonaSynthesizer. Too many corpses being created.
+Process[300] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[301] crashed: KonaSynthesizer. Too many corpses being created.
+SWEET SURF: open #5 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 9 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+Process[298] crashed: mediaserverd. Too many corpses being created.
+SWEET FB: swap 9 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 12 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 14 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+Process[306] crashed: MacinTalkAUSP. Too many corpses being created.
+SWEET FB: swap 17 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 18 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 19 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+CRASH PassKitSpotlight[307] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100105000
+CRASH PassKitSpotlight pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16fcf8e80 far 0x20747ee28
+CRASH PassKitSpotlight x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH PassKitSpotlight bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ecda0 0x1fa0ecd60 0x1a86d9d58
+CRASH PassKitSpotlight reason ns 2 code 0x6: (none)
+Process[307] crashed: PassKitSpotlight. Too many corpses being created.
+Process[308] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[309] crashed: FPSpotlightIndex. Too many corpses being created.
+CRASH CollectionsPoste[297] sig 9 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100bcd000
+CRASH CollectionsPoste pc 0x1eac1d030 lr 0x1eac2eb18 sp 0x16f22e290 far 0x129815000
+CRASH CollectionsPoste x0 0x10004005 x1 0x400000113 x2 0x6080131513 x3 0x70700007303
+CRASH CollectionsPoste bt 0x1eac2edb8 0x1eac1d524 0x1bd5db260 0x1bd54d8b8 0x1b9c878f8 0x1bd54d6b4 0x1bd59e45c 0x1ce39d9e0
+CRASH CollectionsPoste reason ns 7 code 0x3: extension check-in timeout
+Process[297] crashed: CollectionsPoste. Too many corpses being created.
+process mediaserverd[313] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: open #6 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 10 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+Process[313] crashed: mediaserverd. Too many corpses being created.
+Process[314] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[305] crashed: CommCenter. Too many corpses being created.
+Process[315] crashed: ContactsCoreSpot. Too many corpses being created.
+Process[317] crashed: KonaSynthesizer. Too many corpses being created.
+process mediaserverd[316] denied attempt to escape CPU monitor (missing required entitlement).
+Process[318] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[319] crashed: KonaSynthesizer. Too many corpses being created.
+SMP --- sample 4 (cpus=8 edge=0 free=17MB act=1101MB inact=178MB wire=314MB)
+SMP lsd[99] slide 0x2860c000 mh 0x1004c1000
+SMP lsd t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1aa2f8cc0 0x1aa2f8bf4 0x1ccc30344 0x0
+SMP lsd t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1bdff4db8 0x1be017e24 0x1bde233ec
+SMP SpringBoard t1 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b083c 0x1a97b0760 0x1ba3a53a0
+SMP SpringBoard t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t3 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcdf4 0x1b1822818 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t4 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1bdffebfc 0x1be0909e0 0x1be0907ec
+SMP SpringBoard t5 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be010a10 0x1bdfe42e8 0x1be0180d8
+SMP SpringBoard t6 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1c738ff58 0x1c738fc50 0x1b61a37a8 0x1b61a4780 0x1b614a298
+SMP SpringBoard t7 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t8 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1b9fc9fac 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t9 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b9b25230 0x1b9b22338 0x1b61a4780 0x1b6151830 0x1b9b24a6c 0x1b9b1fb38 0x1cbd1e664 0x1cbd1e714
+SMP SpringBoard t10 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b06e0 0x1a97b061c 0x1c3dc6ea4
+SMP SpringBoard t11 pc 0x1eac1d538 lr 0x1b6162454 bt 0x1b6162e00 0x1b6151ab4 0x1b61516ec 0x1b9b2785c 0x1b9b23160 0x21c9ad134 0x1b61a4780 0x1b614564c 0x21c9acb68 0x21c9ab448
+SMP SpringBoard t12 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b9b25a0c 0x1b9b24c6c 0x1d01e9230 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8
+SMP SpringBoard t13 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b61446f4 0x1b6151ad4 0x1b61516ec 0x1c4fd0980 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0
+SMP SpringBoard t14 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b06e0 0x1a97b061c 0x1b075fde4
+SMP SpringBoard t15 pc 0x1eac1d87c lr 0x1fa1ae9ac bt 0x1a97bb0e4 0x1af43bf30 0x1a97d5fd4 0x1c75935bc 0x1d3131050 0x1b615140c 0x1b61a4780 0x1b614a298 0x1b614ad70 0x1b6154dc8
+SMP SpringBoard t16 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x1edf9c5b8 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t17 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1c8c291b8 0x1a97d4a5c 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t18 pc 0x1eac1cfac lr 0x1b6144508 bt 0x1b6144b64 0x1b17c9d9c 0x1a97d4a5c 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t19 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1c3fbb128 0x1c3fbde78 0x1c3fbd554 0x1bba54344 0x21a49574c
+SMP SpringBoard t20 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1ee03e474 0x1ee03ec30 0x1b615140c 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8
+SMP SpringBoard t21 pc 0x1eac1dad0 lr 0x1b6144908 bt 0x1b61446f4 0x1b6151ad4 0x1b61516ec 0x1b9b237e8 0x1b9b258f8 0x1b615de38 0x1b9b213e8 0x1b61a4834 0x1b615c2a0 0x1b614a168
+SMP SpringBoard t22 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t23 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1f9753e98 0x1b61a4780 0x1b614673c 0x1b61587ac 0x1b614a168 0x1b614ad70 0x1b6154dc8
+SMP SpringBoard t24 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be019a08 0x1be00e9e0 0x1be020a48
+SMP SpringBoard t25 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1c4577b58 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0
+SMP SpringBoard t26 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t27 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t28 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be010a10 0x1be0ad8b4 0x1be00ea54
+SMP SpringBoard t29 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t30 pc 0x0 lr 0x0 bt
+SMP SpringBoard t31 pc 0x0 lr 0x0 bt
+SMP SpringBoard t32 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x21dda60d4 0x1a97d4a5c 0x1fa1a80ec
+SWEET SURF: open #7 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 11 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+Process[316] crashed: mediaserverd. Too many corpses being created.
+SWEET SURF: SpringBoard create id 12 105x144 fmt 0x4c413038 bpe 2 bpr 224 planes 0 size 32768 keys 6 -> 0x0
+SWEET SURF: SpringBoard create id 13 102x144 fmt 0x4c413038 bpe 2 bpr 224 planes 0 size 32768 keys 6 -> 0x0
+SWEET SURF: SpringBoard create id 14 360x246 fmt 0x4c413038 bpe 2 bpr 736 planes 0 size 184320 keys 6 -> 0x0
+SWEET FB: display off
+process CommCenter[323] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+Process[324] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[325] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[274] crashed: assetsd. Too many corpses being created.
+Process[327] crashed: PassKitSpotlight. Too many corpses being created.
+process mediaserverd[329] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: open #8 by CollectionsPoster type 0
+SWEET SURF: CollectionsPoster create id 15 1326x1326 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET SURF: CollectionsPoster sel 21
+SWEET SURF: open #9 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 16 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+SWEET SURF: mediaserverd create id 17 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+SWEET SURF: mediaserverd trap 1
+SWEET SURF: mediaserverd trap 4
+SWEET SURF: mediaserverd trap 5
+SWEET SURF: CollectionsPoster sel 20
+SWEET SURF: CollectionsPoster create id 18 1326x1326 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+Process[329] crashed: mediaserverd. Too many corpses being created.
+DAISY INPUT: key 0 down
+SWEET HID: key 0x30 down (1 clients)
+SWEET FB: display on
+SWEET FB: backboardd sel 79 in 2/0 out 0/40 -> 0x0
+DAISY INPUT: key 0 up
+SWEET HID: key 0x30 up (1 clients)
+SWEET SURF: open #10 by PosterBoard type 0
+SWEET SURF: PosterBoard create id 19 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: PosterBoard create id 20 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: open #11 by AegirPoster type 0
+SWEET SURF: AegirPoster sel 40
+SWEET SURF: PosterBoard create id 21 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: AegirPoster create id 22 1125x2436 fmt 0x41303038 bpe 1 bpr 1152 planes 0 size 2809856 keys 5 -> 0x0
+SWEET SURF: PosterBoard create id 23 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+CRASH AegirPoster[332] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100aa3000
+CRASH AegirPoster pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16f35b550 far 0x20747ee28
+CRASH AegirPoster x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH AegirPoster bt 0x1b62684b8 0x1fa0eaf54 0x1fa0dba4c 0x1a86deafc 0x1fa0ea424 0x1fa0ea3d4 0x1b61a4794 0x1b6146ccc
+CRASH AegirPoster reason ns 2 code 0x6: (none)
+Process[332] crashed: AegirPoster. Too many corpses being created.
+SWEET SURF: PosterBoard create id 24 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+Process[323] crashed: CommCenter. Too many corpses being created.
+SWEET SURF: PosterBoard create id 25 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+DAISY TOUCH: INT->1 rc=0 st=0x81
+DAISY TOUCH: st=0x81
+SWEET HID: touch 0 down at 667,2279 edge
+DAISY TOUCH: st=0x81
+DAISY TOUCH: st=0x81
+DAISY TOUCH: st=0x81
+DAISY TOUCH: st=0x81
+DAISY TOUCH: INT->0 rc=0 st=0x81
+DAISY TOUCH: INT->1 rc=0 st=0x81
+SWEET SURF: open #12 by AegirPoster type 0
+SWEET HID: touch 0 up at 627,1256 edge
+SWEET SURF: PosterBoard create id 26 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+DAISY TOUCH: INT->0 rc=0 st=0x00
+SWEET SURF: AegirPoster create id 27 1125x2436 fmt 0x41303038 bpe 1 bpr 1152 planes 0 size 2809856 keys 5 -> 0x0
+Process[333] crashed: AegirPoster. Too many corpses being created.
+SWEET SURF: PosterBoard create id 28 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: PosterBoard create id 29 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: PosterBoard create id 30 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+Process[334] crashed: FPSpotlightIndex. Too many corpses being created.
+SWEET SURF: PosterBoard create id 31 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+process mediaserverd[335] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: PosterBoard create id 32 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+Process[330] crashed: CollectionsPoste. Too many corpses being created.
+SWEET SURF: CollectionsPoster create id 33 1326x1326 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET SURF: open #13 by mediaserverd type 0
+SWEET SURF: mediaserverd create id 34 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET SURF: PosterBoard create id 35 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: mediaserverd create id 36 1024x768 fmt 0x34323066 bpe 1 bpr 1540 planes 2 size 1183744 keys 13 -> 0x0
+SWEET SURF: CollectionsPoster create id 37 1271x1823 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 3145728 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 38 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET SURF: CollectionsPoster create id 39 1271x1823 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 3145728 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 40 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+SWEET SURF: CollectionsPoster create id 41 1271x1823 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 3145728 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 42 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET FB: swap 22 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET SURF: CollectionsPoster create id 43 650x684 fmt 0x4c303038 bpe 1 bpr 704 planes 1 size 487424 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 44 656x688 fmt 0x4c303038 bpe 1 bpr 832 planes 0 size 696320 keys 17 -> 0x0
+SWEET SURF: CollectionsPoster create id 45 650x684 fmt 0x4c303038 bpe 1 bpr 704 planes 1 size 487424 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 46 656x688 fmt 0x4c303038 bpe 1 bpr 832 planes 0 size 696320 keys 17 -> 0x0
+SWEET SURF: CollectionsPoster create id 47 650x684 fmt 0x4c303038 bpe 1 bpr 704 planes 1 size 487424 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 48 656x688 fmt 0x4c303038 bpe 1 bpr 832 planes 0 size 696320 keys 17 -> 0x0
+SWEET SURF: CollectionsPoster create id 49 1105x1160 fmt 0x34323066 bpe 4 bpr 4480 planes 2 size 5197824 keys 9 -> 0x0
+SWEET SURF: CollectionsPoster create id 50 1105x1160 fmt 0x42475241 bpe 4 bpr 6144 planes 0 size 9437184 keys 11 -> 0x0
+SWEET SURF: CollectionsPoster create id 51 512x512 fmt 0x34323066 bpe 4 bpr 2048 planes 2 size 1048576 keys 9 -> 0x0
+SWEET SURF: CollectionsPoster create id 52 1105x1160 fmt 0x42475241 bpe 4 bpr 6144 planes 0 size 9437184 keys 11 -> 0x0
+SWEET SURF: CollectionsPoster create id 53 512x512 fmt 0x34323066 bpe 4 bpr 2048 planes 2 size 1048576 keys 9 -> 0x0
+SWEET FB: swap 23 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET SURF: CollectionsPoster create id 54 1105x1160 fmt 0x42475241 bpe 4 bpr 6144 planes 0 size 9437184 keys 11 -> 0x0
+SWEET SURF: CollectionsPoster create id 55 512x512 fmt 0x34323066 bpe 4 bpr 2048 planes 2 size 1048576 keys 9 -> 0x0
+SWEET SURF: PosterBoard create id 56 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET SURF: CollectionsPoster create id 57 1326x1160 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET SURF: open #14 by CollectionsPoster type 0
+SWEET SURF: CollectionsPoster create id 58 1326x1326 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 59 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET SURF: mediaserverd create id 60 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+SWEET SURF: CollectionsPoster create id 61 1326x1160 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET SURF: mediaserverd create id 62 512x512 fmt 0x4c303038 bpe 1 bpr 704 planes 0 size 462848 keys 17 -> 0x0
+Process[335] crashed: mediaserverd. Too many corpses being created.
+SWEET SURF: CollectionsPoster create id 63 1326x1326 fmt 0x4c303038 bpe 1 bpr 1536 planes 1 size 2359296 keys 11 -> 0x0
+SWEET FB: swap 24 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET SURF: PosterBoard create id 64 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+SWEET HID: touch 0 down at 575,2279 edge
+DAISY TOUCH: INT->1 rc=0 st=0x81
+SWEET HID: touch 0 up at 562,1133 edge
+DAISY TOUCH: INT->0 rc=0 st=0x00
+SWEET FB: swap 25 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 27 layer 0 surface 4 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET FB: swap 28 layer 0 surface 3 1125x2436 fmt 0x42475241 bpr 4608 a 0,0 1125x2436 b 0,0 1125x2436
+SWEET SURF: PosterBoard create id 65 1125x2436 fmt 0x77333072 bpe 4 bpr 4608 planes 0 size 11227136 keys 10 -> 0x0
+Process[342] crashed: ContactsCoreSpot. Too many corpses being created.
+process mediaserverd[343] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET SURF: open #15 by mediaserverd type 0
+Process[336] crashed: CollectionsPoste. Too many corpses being created.
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+Process[343] crashed: mediaserverd. Too many corpses being created.
+SWEET SURF: open #16 by AegirPoster type 0
+Process[347] crashed: AegirPoster. Too many corpses being created.
+Process[350] crashed: KonaSynthesizer. Too many corpses being created.
+Process[351] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[352] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[353] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[354] crashed: KonaSynthesizer. Too many corpses being created.
+Process[355] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[349] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[356] denied attempt to escape CPU monitor (missing required entitlement).
+Process[346] crashed: CollectionsPoste. Too many corpses being created.
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+Process[356] crashed: mediaserverd. Too many corpses being created.
+Process[359] crashed: KonaSynthesizer. Too many corpses being created.
+Process[360] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[361] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[362] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[363] crashed: KonaSynthesizer. Too many corpses being created.
+Process[364] crashed: MacinTalkAUSP. Too many corpses being created.
+process CommCenter[338] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process mediaserverd[366] denied attempt to escape CPU monitor (missing required entitlement).
+Process[357] crashed: CollectionsPoste. Too many corpses being created.
+SWEET HID: touch 0 down at 857,23 edge
+SWEET FB: open by CollectionsPoster type 0
+SWEET FB: open by CollectionsPoster type 0
+Couldn't build index for com.apple.mount_hfs: Not eligible for acceleration
+Process[370] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 up at 804,2094 edge
+Process[338] crashed: CommCenter. Too many corpses being created.
+Process[375] crashed: AegirPoster. Too many corpses being created.
+Process[366] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 652,2050
+SWEET HID: touch 0 up at 811,1351
+Process[376] crashed: PassKitSpotlight. Too many corpses being created.
+process mediaserverd[377] denied attempt to escape CPU monitor (missing required entitlement).
+Process[377] crashed: mediaserverd. Too many corpses being created.
+Process[381] crashed: KonaSynthesizer. Too many corpses being created.
+Process[382] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[383] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[384] crashed: KonaSynthesizer. Too many corpses being created.
+Process[385] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[387] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[395] crashed: FPSpotlightIndex. Too many corpses being created.
+process mediaserverd[396] denied attempt to escape CPU monitor (missing required entitlement).
+Process[394] crashed: AegirPoster. Too many corpses being created.
+Process[396] crashed: mediaserverd. Too many corpses being created.
+Process[397] crashed: AegirPoster. Too many corpses being created.
+process CommCenter[374] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process mediaserverd[398] denied attempt to escape CPU monitor (missing required entitlement).
+Process[398] crashed: mediaserverd. Too many corpses being created.
+Process[374] crashed: CommCenter. Too many corpses being created.
+SWEET HID: touch 0 down at 691,843
+SWEET HID: touch 0 up at 691,843
+Process[402] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[404] denied attempt to escape CPU monitor (missing required entitlement).
+Process[406] crashed: AegirPoster. Too many corpses being created.
+Process[404] crashed: mediaserverd. Too many corpses being created.
+Process[400] crashed: CommCenter. Too many corpses being created.
+Process[408] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[409] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[410] crashed: KonaSynthesizer. Too many corpses being created.
+process mediaserverd[412] denied attempt to escape CPU monitor (missing required entitlement).
+Process[413] crashed: ContactsCoreSpot. Too many corpses being created.
+Process[416] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[417] crashed: KonaSynthesizer. Too many corpses being created.
+Process[418] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[412] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 623,1819
+SWEET HID: touch 0 up at 623,1819
+Process[421] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[422] denied attempt to escape CPU monitor (missing required entitlement).
+Process[423] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 935,403
+SWEET HID: touch 0 up at 935,403
+Process[422] crashed: mediaserverd. Too many corpses being created.
+SMP --- sample 5 (cpus=8 edge=0 free=70MB act=1073MB inact=442MB wire=311MB)
+SMP lsd[99] slide 0x2860c000 mh 0x1004c1000
+SMP lsd t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1aa2f8cc0 0x1aa2f8bf4 0x1ccc30344 0x0
+SMP lsd t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t3 pc 0x0 lr 0x0 bt
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1e7541998 0x1b170034c 0x1b16fffc4 0x1ede715e8 0x1ccc30344
+SMP SpringBoard t1 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b083c 0x1a97b0760 0x1ba3a53a0
+SMP SpringBoard t2 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcdf4 0x1b1822818 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t3 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1c738ff58 0x1c738fc50 0x1b61a37a8 0x1b61a4780 0x1b614a298
+SMP SpringBoard t4 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1b9fc9fac 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t5 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t6 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1c4577b58 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0
+SMP SpringBoard t7 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t8 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x1edf9c5b8 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t9 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1c8c291b8 0x1a97d4a5c 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t10 pc 0x1eac1cfac lr 0x1b6144508 bt 0x1b6144b64 0x1b17c9d9c 0x1a97d4a5c 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t11 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t12 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1bdffebfc 0x1be0909e0 0x1be0907ec
+SMP SpringBoard t13 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t14 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x21dda60d4 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t15 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1ee03e474 0x1ee03ec30 0x1b615140c 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8
+SMP SpringBoard t16 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t17 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be010a10 0x1bdfe42e8 0x1be0180d8
+SMP SpringBoard t18 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t19 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be019a08 0x1be00e9e0 0x1be020a48
+process mediaserverd[425] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET HID: touch 0 down at 927,411
+SWEET HID: touch 0 up at 927,410
+Process[425] crashed: mediaserverd. Too many corpses being created.
+Process[427] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[428] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[429] crashed: KonaSynthesizer. Too many corpses being created.
+SWEET HID: touch 0 down at 891,413
+SWEET HID: touch 0 up at 891,413
+process CommCenter[414] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+Couldn't build index for com.apple.deleted_helper: Not eligible for acceleration
+SWEET HID: touch 0 down at 271,323
+Process[432] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 up at 671,248
+Process[442] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[444] denied attempt to escape CPU monitor (missing required entitlement).
+Process[414] crashed: CommCenter. Too many corpses being created.
+Process[447] crashed: PassKitSpotlight. Too many corpses being created.
+Process[444] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 979,380
+SWEET HID: touch 0 up at 979,380
+SWEET HID: touch 0 down at 985,373
+SWEET HID: touch 0 up at 985,373
+process mediaserverd[449] denied attempt to escape CPU monitor (missing required entitlement).
+Process[445] crashed: CommCenter. Too many corpses being created.
+Process[449] crashed: mediaserverd. Too many corpses being created.
+Process[451] crashed: AegirPoster. Too many corpses being created.
+Process[452] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 635,2279 edge
+SWEET HID: touch 0 up at 601,1570 edge
+process mediaserverd[453] denied attempt to escape CPU monitor (missing required entitlement).
+process CommCenter[454] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+Process[456] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[457] crashed: KonaSynthesizer. Too many corpses being created.
+Process[453] crashed: mediaserverd. Too many corpses being created.
+Process[458] crashed: MacinTalkAUSP. Too many corpses being created.
+SWEET HID: touch 0 down at 629,2279 edge
+SWEET HID: touch 0 up at 568,1759 edge
+process mediaserverd[460] denied attempt to escape CPU monitor (missing required entitlement).
+Process[460] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 703,1754
+Process[463] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[464] crashed: KonaSynthesizer. Too many corpses being created.
+Process[465] crashed: MacinTalkAUSP. Too many corpses being created.
+SWEET HID: touch 0 up at 792,920
+Process[466] crashed: AegirPoster. Too many corpses being created.
+Process[467] crashed: FPSpotlightIndex. Too many corpses being created.
+Process[468] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 662,817
+SWEET HID: touch 0 up at 662,817
+process mediaserverd[469] denied attempt to escape CPU monitor (missing required entitlement).
+Process[469] crashed: mediaserverd. Too many corpses being created.
+CRASH Preferences[405] sig 9 code 0x0 sub 0x0 slide 0x2860c000 mh 0x100803000
+CRASH Preferences pc 0x1eac1dad0 lr 0x1b6144908 sp 0x16f5f8170 far 0x2056e7c98
+CRASH Preferences x0 0xfffffffffffffffc x1 0x0 x2 0x2d01 x3 0x0
+CRASH Preferences bt 0x1b614484c 0x1b8c4da84 0x22fa5fea4 0x22fa6271c 0x22fa61b04 0x1cae60648 0x1cae5f8f8 0x22fa66d28
+CRASH Preferences reason ns 10 code 0x8badf00d: <RBSTerminateContext| domain:10 code:0x8BADF00D explanation:[application<com.apple.Preferences>:405] failed to terminate gracefully after 5.0s
+
+ProcessVisibility: Unknown
+ProcessState: Running
+WatchdogEvent: process-exit
+WatchdogVisibility: Background
+WatchdogCPUStatistics: (
+    "Elapsed total CPU time (seconds): 24.070 (user 17.570, system 6.500), 51% CPU",
+    "Elapsed application CPU time (seconds): 0.098, 0% CPU"
+) reportType:StackShot maxTerminationResistance:Interactive>
+process mediaserverd[473] denied attempt to escape CPU monitor (missing required entitlement).
+Process[454] crashed: CommCenter. Too many corpses being created.
+SWEET HID: touch 0 down at 646,1797
+SWEET HID: touch 0 up at 646,1797
+Process[473] crashed: mediaserverd. Too many corpses being created.
+Process[475] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[476] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[477] crashed: KonaSynthesizer. Too many corpses being created.
+Process[478] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 863,409
+SWEET HID: touch 0 up at 863,409
+Process[479] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[480] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET HID: touch 0 down at 996,395
+SWEET HID: touch 0 up at 996,395
+Process[480] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 686,1425
+SWEET HID: touch 0 up at 767,863
+Process[482] crashed: ContactsCoreSpot. Too many corpses being created.
+SWEET HID: touch 0 down at 214,215
+SWEET HID: touch 0 up at 214,215
+SWEET HID: touch 0 down at 976,0 edge
+SWEET HID: touch 1 down at 790,307
+SWEET HID: touch 2 down at 976,695
+SWEET HID: touch 2 up at 976,695
+SWEET HID: touch 2 down at 978,700
+SWEET HID: touch 2 up at 978,700
+SWEET HID: touch 0 up at 1014,162 edge
+SWEET HID: touch 1 up at 918,544
+SWEET HID: touch 2 down at 943,447
+SWEET HID: touch 0 down at 734,702
+SWEET HID: touch 1 down at 955,1080
+SWEET HID: touch 3 down at 825,861
+SWEET HID: touch 1 up at 965,1103
+SWEET HID: touch 1 down at 793,261
+process mediaserverd[484] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET HID: touch 0 up at 728,693
+SWEET HID: touch 1 up at 793,260
+SWEET HID: touch 2 up at 908,467
+SWEET HID: touch 3 up at 885,979
+SWEET HID: touch 2 down at 854,450
+SWEET HID: touch 0 down at 812,755
+SWEET HID: touch 3 down at 989,1162
+SWEET HID: touch 0 up at 765,747
+SWEET HID: touch 0 down at 813,861
+SWEET HID: touch 3 up at 994,1168
+SWEET HID: touch 1 down at 782,798
+SWEET HID: touch 1 up at 785,798
+SWEET HID: touch 1 down at 961,429
+SWEET HID: touch 0 up at 661,562
+SWEET HID: touch 1 up at 961,429
+SWEET HID: touch 2 up at 817,277
+Process[485] crashed: AegirPoster. Too many corpses being created.
+process CommCenter[474] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+Process[484] crashed: mediaserverd. Too many corpses being created.
+Process[486] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 682,2064
+SWEET HID: touch 0 up at 676,1435
+Process[474] crashed: CommCenter. Too many corpses being created.
+process mediaserverd[488] denied attempt to escape CPU monitor (missing required entitlement).
+Process[490] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[491] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[492] crashed: KonaSynthesizer. Too many corpses being created.
+Process[488] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 170,164
+SWEET HID: touch 0 up at 170,164
+SWEET HID: touch 0 down at 73,190
+SWEET HID: touch 0 up at 73,190
+SWEET HID: touch 0 down at 97,165
+SWEET HID: touch 0 up at 97,165
+SWEET HID: touch 0 down at 170,239
+SWEET HID: touch 0 up at 170,239
+SWEET HID: touch 0 down at 241,192
+Process[487] crashed: CommCenter. Too many corpses being created.
+SWEET HID: touch 0 up at 241,192
+process mediaserverd[495] denied attempt to escape CPU monitor (missing required entitlement).
+Process[497] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[496] crashed: AegirPoster. Too many corpses being created.
+Process[498] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[495] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 592,2274 edge
+Process[499] crashed: KonaSynthesizer. Too many corpses being created.
+SWEET HID: touch 0 up at 605,1779 edge
+Process[500] crashed: AegirPoster. Too many corpses being created.
+SMP --- sample 6 (cpus=8 edge=0 free=42MB act=1082MB inact=534MB wire=322MB)
+SMP lsd[99] slide 0x2860c000 mh 0x1004c1000
+SMP lsd t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1aa2f8cc0 0x1aa2f8bf4 0x1ccc30344 0x0
+SMP lsd t1 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t2 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP lsd t3 pc 0x0 lr 0x0 bt
+SMP SpringBoard[26] slide 0x2860c000 mh 0x100519000
+SMP SpringBoard t0 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1e7541998 0x1b170034c 0x1b16fffc4 0x1ede715e8 0x1ccc30344
+SMP SpringBoard t1 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1a9818224 0x1a97b1cb0 0x1a97b083c 0x1a97b0760 0x1ba3a53a0
+SMP SpringBoard t2 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcdf4 0x1b1822818 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t3 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1c738ff58 0x1c738fc50 0x1b61a37a8 0x1b61a4780 0x1b614a298
+SMP SpringBoard t4 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1b9fc9fac 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t5 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be010a10 0x1bdfe42e8 0x1be0180d8
+SMP SpringBoard t6 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x1edf9c5b8 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t7 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1af4acbec 0x1c8c291b8 0x1a97d4a5c 0x1fa1a80ec 0x1fa1a672c
+SMP SpringBoard t8 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x1b17c9d88 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t9 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t10 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t11 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1af468148 0x1af4692e0 0x1af46dd20 0x1a97bcef8 0x1a97bcda4 0x21dda60d4 0x1a97d4a5c 0x1fa1a80ec
+SMP SpringBoard t12 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1be019a08 0x1be00e9e0 0x1be020a48
+SMP SpringBoard t13 pc 0x1eac1d030 lr 0x1eac2eb18 bt 0x1eac2edb8 0x1eac1d524 0x1b615aec4 0x1b615b25c 0x1fa1fa0ec 0x1b9cb4934 0x1b9cb44f8 0x1bdffebfc 0x1be0909e0 0x1be0907ec
+SMP SpringBoard t14 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1c4577b58 0x1b61a37a8 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8 0x1fa1a6bd0
+SMP SpringBoard t15 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1ee03e474 0x1ee03ec30 0x1b615140c 0x1b61a4780 0x1b614a298 0x1b614ada0 0x1b6154dc8
+SMP SpringBoard t16 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t17 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t18 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+SMP SpringBoard t19 pc 0x1eac1df3c lr 0x1fa1a930c bt 0x1fa1af720 0x1a97c3220 0x1be0907d4 0x1f9753e98 0x1b61a4780 0x1b614673c 0x1b61587ac 0x1b614a168 0x1b614ad70 0x1b6154dc8
+SMP SpringBoard t20 pc 0x1eac1d4f0 lr 0x1fa1a6c1c bt 0x1fa1a6720
+Process[501] crashed: PassKitSpotlight. Too many corpses being created.
+SWEET HID: touch 0 down at 652,1831
+SWEET HID: touch 0 up at 655,1470
+CRASH aggregated[75] sig 6 code 0x0 sub 0x0 slide 0x2860c000 mh 0x1003b7000
+CRASH aggregated pc 0x1eac23198 lr 0x1fa1b25f8 sp 0x16fa48310 far 0x1004fe000
+CRASH aggregated x0 0x0 x1 0x0 x2 0x0 x3 0x0
+CRASH aggregated bt 0x1b62684b8 0x1b62bcd8c 0x1d8e2e2b8 0x1d8e17ad8 0x1d8e11554 0x1b61a4780 0x1b614564c 0x1af3fd8a8
+CRASH aggregated reason ns 2 code 0x6: (none)
+Process[75] crashed: aggregated. Too many corpses being created.
+process mediaserverd[504] denied attempt to escape CPU monitor (missing required entitlement).
+Process[504] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 654,818
+SWEET HID: touch 0 up at 654,818
+Process[502] crashed: CommCenter. Too many corpses being created.
+Process[503] crashed: aggregated. Too many corpses being created.
+process mediaserverd[509] denied attempt to escape CPU monitor (missing required entitlement).
+Process[508] crashed: AegirPoster. Too many corpses being created.
+Process[510] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[511] crashed: MacinTalkAUSP. Too many corpses being created.
+Process[512] crashed: KonaSynthesizer. Too many corpses being created.
+Process[509] crashed: mediaserverd. Too many corpses being created.
+Process[513] crashed: AegirPoster. Too many corpses being created.
+SWEET HID: touch 0 down at 526,1805
+SWEET HID: touch 0 up at 526,1805
+process mediaserverd[516] denied attempt to escape CPU monitor (missing required entitlement).
+Process[516] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 758,408
+SWEET HID: touch 0 up at 758,408
+Process[519] crashed: FPSpotlightIndex. Too many corpses being created.
+Process[520] crashed: ContactsCoreSpot. Too many corpses being created.
+Process[514] crashed: CommCenter. Too many corpses being created.
+Process[515] crashed: aggregated. Too many corpses being created.
+Process[521] crashed: AegirPoster. Too many corpses being created.
+process mediaserverd[522] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET HID: touch 0 down at 956,390
+SWEET HID: touch 0 up at 956,389
+Process[522] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 941,391
+SWEET HID: touch 0 up at 943,395
+SWEET HID: touch 0 down at 967,394
+SWEET HID: touch 0 up at 967,394
+SWEET HID: touch 0 down at 954,395
+SWEET HID: touch 0 up at 954,395
+SWEET HID: touch 0 down at 948,392
+SWEET HID: touch 0 up at 948,392
+SWEET HID: touch 0 down at 933,396
+SWEET HID: touch 0 up at 933,396
+SWEET HID: touch 0 down at 927,402
+SWEET HID: touch 0 up at 927,402
+SWEET HID: touch 0 down at 929,405
+SWEET HID: touch 0 up at 929,405
+SWEET HID: touch 0 down at 930,398
+SWEET HID: touch 0 up at 930,398
+SWEET HID: touch 0 down at 936,401
+SWEET HID: touch 0 up at 936,401
+SWEET HID: touch 0 down at 925,404
+SWEET HID: touch 0 up at 925,404
+SWEET HID: touch 0 down at 932,403
+SWEET HID: touch 0 up at 932,403
+SWEET HID: touch 0 down at 902,398
+SWEET HID: touch 0 up at 904,398
+SWEET HID: touch 0 down at 921,385
+Process[526] crashed: KonaSynthesizer. Too many corpses being created.
+Process[527] crashed: SiriTTSSynthesiz. Too many corpses being created.
+SWEET HID: touch 0 up at 921,385
+Process[528] crashed: MacinTalkAUSP. Too many corpses being created.
+SWEET HID: touch 0 down at 930,400
+SWEET HID: touch 0 up at 930,400
+SWEET HID: touch 0 down at 928,403
+SWEET HID: touch 0 up at 928,403
+process mediaserverd[530] denied attempt to escape CPU monitor (missing required entitlement).
+SWEET HID: touch 0 down at 936,383
+SWEET HID: touch 0 up at 936,383
+SWEET HID: touch 0 down at 936,381
+SWEET HID: touch 0 up at 936,381
+SWEET HID: touch 0 down at 914,392
+SWEET HID: touch 0 up at 914,392
+SWEET HID: touch 0 down at 934,377
+SWEET HID: touch 0 up at 934,377
+SWEET HID: touch 0 down at 926,381
+SWEET HID: touch 0 up at 926,381
+Process[530] crashed: mediaserverd. Too many corpses being created.
+SWEET HID: touch 0 down at 642,2277 edge
+SWEET HID: touch 0 up at 790,1535 edge
+Process[524] crashed: aggregated. Too many corpses being created.
+DAISY INPUT: key 0 down
+SWEET HID: key 0x30 down (1 clients)
+Process[532] crashed: KonaSynthesizer. Too many corpses being created.
+Process[533] crashed: SiriTTSSynthesiz. Too many corpses being created.
+Process[534] crashed: MacinTalkAUSP. Too many corpses being created.
+process mediaserverd[535] denied attempt to escape CPU monitor (missing required entitlement).
+Process[535] crashed: mediaserverd. Too many corpses being created.
+Process[539] crashed: PassKitSpotlight. Too many corpses being created.
+process CommCenter[523] crossed thread count high watermark (32), EXC_RESOURCE supressed, internal diagnostics disabled.
+process mediaserverd[540] denied attempt to escape CPU monitor (missing required entitlement).
+Process[326] crashed: assetsd. Too many corpses being created.
+Process[540] crashed: mediaserverd. Too many corpses being created.
